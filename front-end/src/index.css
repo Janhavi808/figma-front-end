@@ -1,0 +1,7 @@
+@import "tailwindcss";
+/* index.css */
+@media (min-width: 768px) {
+  .sidebar-md-height {
+    height: calc(100vh - 95px);
+  }
+}
